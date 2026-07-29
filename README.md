@@ -1,2 +1,2 @@
 # SV_mods
-A set of my auto-StardewValley mods: Science for Farming✌️
+Auto-StardewValley mods: Science for Farming, aka"科技兴农计划"✌️
